@@ -1,0 +1,185 @@
+[
+  {
+    "slug": "zendo-whatsapp-crm",
+    "title": "Zendo WhatsApp CRM",
+    "categories": [
+      "CRM"
+    ],
+    "description": "An Appfinity CRM case study on Zendo’s shared messaging inbox, CRM workflows, AI chatbot and multi-tenant workspace model.",
+    "summary": "Zendo brings customer messages, leads, deals and follow-up tasks into one workspace. Staff can pick up conversations in the shared inbox and continue working from the web or the Flutter mobile app.",
+    "image": "/case-study-media/zendo-whatsapp-crm/inbox.webp",
+    "imageAlt": "Zendo mobile inbox with channel filters and a list of conversations",
+    "attribution": "Portfolio concept. OKAO-EMMANUEL publishes Zendo. Appfinity’s project role and client outcomes are pending validation.",
+    "layout": "zendo-whatsapp-crm"
+  },
+  {
+    "slug": "surveyflow-crm",
+    "title": "SurveyFlow for Perfex CRM",
+    "categories": [
+      "CRM"
+    ],
+    "description": "An Appfinity CRM case study on building, distributing and reviewing multi-step surveys in Perfex CRM with SurveyFlow.",
+    "summary": "SurveyFlow helps CRM teams build multi-step surveys, share them with the right audience and review responses alongside the clients, leads and projects they work with.",
+    "image": "/case-study-media/surveyflow-crm/form-builder.webp",
+    "imageAlt": "SurveyFlow visual builder with a field palette, two survey pages and a field settings panel",
+    "attribution": "Portfolio concept. SurveyFlow is published by halilaltndg. Appfinity’s project role and client outcomes are pending validation.",
+    "layout": "surveyflow-crm"
+  },
+  {
+    "slug": "converse-ai-crm",
+    "title": "Converse AI",
+    "categories": [
+      "CRM"
+    ],
+    "description": "An Appfinity CRM portfolio concept exploring how Converse organizes customer conversations, contact records and follow-ups on Windows.",
+    "summary": "Converse brings customer messaging, contact records and follow-ups into a Windows desktop workspace. Staff can use it to manage replies themselves or review AI-assisted drafts before sending.",
+    "image": "/case-study-media/converse-ai-crm/inbox.webp",
+    "imageAlt": "Converse inbox with channel filters, a conversation list, and an open message thread",
+    "attribution": "Private portfolio concept. Converse is published by dcjourney. Appfinity’s project role and client outcomes are pending validation.",
+    "layout": "converse-ai-crm"
+  },
+  {
+    "slug": "xero-rise-crm",
+    "title": "Xero Integration for RISE CRM",
+    "categories": [
+      "CRM"
+    ],
+    "description": "An Appfinity CRM portfolio concept on sending contacts, invoices and payments from RISE CRM to Xero with a visible sync queue.",
+    "summary": "Send contacts, invoices and payment records from RISE CRM to Xero with a queue that shows what is waiting, what ran and what needs attention.",
+    "image": "/case-study-media/xero-rise-crm/dashboard.webp",
+    "imageAlt": "RISE CRM dashboard with connection, queue and failed job summaries",
+    "attribution": "Portfolio concept. The plugin is published by by8e. Appfinity’s project role and client outcomes are pending validation.",
+    "layout": "xero-rise-crm"
+  },
+  {
+    "slug": "deal-rooms-crm",
+    "title": "Deal Rooms for Perfex CRM",
+    "categories": [
+      "CRM"
+    ],
+    "description": "A CRM portfolio case study on FlexRoom, the Deal Rooms Module for Perfex CRM. Explore how teams assemble buyer pages, share proposals and follow deal activity.",
+    "summary": "FlexRoom adds a shareable buyer workspace to Perfex CRM. Sales teams can put the proposal, supporting files and next steps on one page, then follow buyer activity from the CRM.",
+    "image": "/case-study-media/deal-rooms-crm/dashboard.webp",
+    "imageAlt": "Perfex Deal Rooms dashboard showing live rooms, buyer views, comments, expiry and recent activity",
+    "attribution": "Portfolio concept. The Deal Rooms Module for Perfex CRM is published by flexibyte88. Appfinity’s project role and client outcomes are pending validation.",
+    "layout": "converse-ai-crm"
+  },
+  {
+    "slug": "accounting-inventory-erp",
+    "title": "Accounting & Inventory Management",
+    "categories": [
+      "ERP"
+    ],
+    "description": "An Appfinity ERP case study covering purchasing, warehouse inventory, point of sale and accounting records in a web-based system.",
+    "summary": "This web-based ERP brings together purchasing, warehouse stock, point-of-sale transactions and account records for businesses that operate across shops and warehouses.",
+    "image": "/case-study-media/accounting-inventory-erp/dashboard.webp",
+    "imageAlt": "ERP dashboard with sales trends, product categories and activity summaries",
+    "attribution": "Portfolio concept. The ERP is published by polo_khan. Appfinity’s project role and client outcomes are pending validation.",
+    "layout": "accounting-inventory-erp"
+  },
+  {
+    "slug": "coravo-crm-erp",
+    "title": "Coravo CRM & ERP",
+    "categories": [
+      "CRM",
+      "ERP"
+    ],
+    "description": "An Appfinity portfolio concept exploring Coravo’s CRM, sales, inventory, accounting and AI workflows.",
+    "summary": "Coravo brings CRM, sales, inventory, accounting and HR into one web workspace. Teams can follow a deal through sales and invoicing, while a separate administration panel supports operators running Coravo as a SaaS.",
+    "image": "/case-study-media/coravo-crm-erp/coravo-deals.webp",
+    "imageAlt": "Kanban sales pipeline with deal-stage columns and an AI insights panel",
+    "attribution": "Portfolio concept. Coravo is published by SoftEntra. Appfinity’s project role and client outcomes are pending validation.",
+    "layout": "coravo-crm-erp"
+  },
+  {
+    "slug": "perfex-appointment-booking",
+    "title": "Appointment Booking for Perfex CRM",
+    "categories": [
+      "ERP"
+    ],
+    "description": "An Appfinity case study on appointment booking inside Perfex CRM, from configuring availability to client scheduling and reporting.",
+    "summary": "This Perfex CRM module turns working hours and booking rules into times clients can select online. Teams can then manage appointments, keep track of eligible payments and review activity in the same CRM.",
+    "image": "/case-study-media/perfex-appointment-booking/client-booking.webp",
+    "imageAlt": "Client booking form with service details, an availability calendar and appointment fields",
+    "attribution": "Portfolio concept. The module is published by GreenTech_Solutions. Appfinity’s project role and client outcomes are pending validation.",
+    "layout": "perfex-appointment-booking"
+  },
+  {
+    "slug": "rental-management-crm",
+    "title": "Rental Management for Perfex CRM",
+    "categories": [
+      "CRM"
+    ],
+    "description": "An Appfinity CRM case study on product rental pricing, customer bookings, returns and maintenance inside Perfex CRM.",
+    "summary": "GreenTech_Solutions’ Rental Management module connects rentable products, customer bookings, order approvals, returns and maintenance. It runs inside Perfex CRM and requires the Inventory Management module.",
+    "image": "/case-study-media/rental-management-crm/rental-product.webp",
+    "imageAlt": "Client portal product page with pricing options, available quantity and rental dates",
+    "attribution": "Portfolio concept. The module is published by GreenTech_Solutions. Appfinity’s project role and client outcomes are pending validation.",
+    "layout": "rental-management-crm"
+  },
+  {
+    "slug": "iron-bird-fit",
+    "title": "Iron Bird Fit",
+    "layout": "iron-bird-fit",
+    "categories": [
+      "Mobile Apps"
+    ],
+    "description": "A case study on how Iron Bird Fit brings coach-assigned workouts, nutrition logs, activity tracking and coaching conversations into one Android app.",
+    "summary": "Iron Bird Fit brings personalized training and meal plans together with daily logging, activity tracking and one-to-one communication with a coach.",
+    "image": "/case-study-media/iron-bird-fit/welcome.webp",
+    "imageAlt": "Iron Bird Fitness welcome screen and Get Started button"
+    
+  },
+  {
+    "slug": "direct-orthopedic-therapy",
+    "title": "Direct Orthopedic Therapy",
+    "layout": "direct-orthopedic-therapy",
+    "categories": [
+      "Mobile Apps"
+    ],
+    "description": "A case study on the Direct Orthopedic Therapy Android app for accessing assigned home exercises, tracking completion and messaging providers.",
+    "summary": "The Direct Orthopedic Therapy app gives patients access to their assigned home exercise program, with instructional videos, completion tracking and provider messaging between visits.",
+    "image": "/case-study-media/direct-orthopedic-therapy/exercise-plan.webp",
+    "imageAlt": "Home exercise program showing assigned exercises and completion progress"
+   
+  },
+  {
+    "slug": "orthopedic-app",
+    "title": "All-in-One Orthopedic App",
+    "layout": "orthopedic-app",
+    "categories": [
+      "Mobile Apps"
+    ],
+    "description": "A case study on how the All-in-one Orthopedic App organises eight learning and reference tools for Android.",
+    "summary": "The All-in-one Orthopedic App brings examination references, illustrated orthopedic topics and practice questions into a single Android app for orthopedic professionals.",
+    "image": "/case-study-media/orthopedic-app/home.webp",
+    "imageAlt": "All-in-one Orthopedic App home screen with study categories and latest posts"
+   
+  },
+  {
+    "slug": "osdental-mobile",
+    "title": "OSDental Mobile",
+    "layout": "osdental-mobile",
+    "categories": [
+      "Mobile Apps"
+    ],
+    "description": "Explore how OSDental Mobile helps dental service providers review goal statuses, compare performance with targets and follow goal updates.",
+    "summary": "OSDental Mobile gives dental service providers a quick way to see where they stand against their goals and review the daily results behind each target.",
+    "image": "/case-study-media/osdental-mobile/goal-status-overview.webp",
+    "imageAlt": "Dashboard with goal totals and six performance statuses"
+  
+  },
+  {
+    "slug": "artist-helper",
+    "title": "Artist Helper",
+    "layout": "artist-helper",
+    "categories": [
+      "Mobile Apps"
+    ],
+    "description": "A case study on Artist Helper, an Android app for isolating colours in reference images and overlaying them on the camera feed.",
+    "summary": "Artist Helper lets artists isolate a colour in a reference image, compare the filtered view with the original and overlay the processed image on a live camera feed.",
+    "image": "/case-study-media/artist-helper/reference-and-palette.webp",
+    "imageAlt": "Building reference image with five colour swatches and a sensitivity control"
+    
+  }
+]

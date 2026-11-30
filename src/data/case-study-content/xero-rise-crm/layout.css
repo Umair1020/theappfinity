@@ -1,0 +1,60 @@
+.appfinity-case-study .preview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; align-items: start; }
+.appfinity-case-study .preview-grid .primary-screen { grid-column: 1 / -1; }
+.appfinity-case-study .product-surface { margin: 0; min-width: 0; }
+.appfinity-case-study .desktop-screen {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #c3d1e7;
+  border-radius: 14px;
+  background: #f7f9fc;
+  box-shadow: 0 10px 26px #142e531b;
+}
+.appfinity-case-study .desktop-screen:hover { border-color: #5e85c8; }
+.appfinity-case-study .screen-crop {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: var(--frame-ratio);
+  background: white;
+}
+.appfinity-case-study .screen-crop img {
+  position: absolute;
+  top: var(--frame-y);
+  left: var(--frame-x);
+  width: var(--frame-zoom);
+  max-width: none;
+  height: auto;
+}
+.appfinity-case-study .product-preview figcaption, .appfinity-case-study .screen-caption {
+  margin-top: .65rem;
+  color: var(--muted);
+  font-size: .9rem;
+  font-weight: 650;
+  text-align: left;
+}
+.appfinity-case-study .product-preview .gallery-note { margin-top: 1rem; }
+.appfinity-case-study .stack { margin-top: 2rem; }
+.appfinity-case-study .stack ul { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 1rem 0 0; list-style: none; }
+.appfinity-case-study .stack li { padding: .45rem .8rem; border: 1px solid var(--line); background: white; border-radius: 99px; font-size: .88rem; font-weight: 650; }
+
+@media (max-width: 655px) {
+  .appfinity-case-study .preview-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .appfinity-case-study .desktop-screen { border-radius: 10px; }
+}
+
+.appfinity-case-study .walkthrough {
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+}
+.appfinity-case-study .walkthrough.reverse {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+}
+.appfinity-case-study .walkthrough .visual {
+  padding: 0;
+  background: transparent;
+  min-width: 0;
+}
+@media (max-width: 780px) {
+  .appfinity-case-study .walkthrough, .appfinity-case-study .walkthrough.reverse { grid-template-columns: minmax(0, 1fr); }
+  .appfinity-case-study .reverse .visual, .appfinity-case-study .reverse > div:last-child { grid-column: auto; grid-row: auto; }
+  .appfinity-case-study .walkthrough .visual { order: 1; }
+}

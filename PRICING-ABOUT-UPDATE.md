@@ -1,0 +1,7 @@
+# About, pricing and global typography update
+
+- Home About: supplied stats and original five logo PNGs, stats left/reviews right, blue review cards. Trustindex has no numeric rating because none was provided. Existing review claims and stats should be verified before publishing.
+- Pricing: six interactive categories and responsive package carousel. Original four Website Design package prices and feature lists preserved. App Development, Digital Marketing, CMS Website and SEO rates transcribed from supplied screenshots. Logo Design has proposed quote-only options because no rates were supplied. Confirm new rates and currency before publishing. Existing old prices retained; inconsistent discount percentage labels omitted. Order Now links to existing contact route with service and plan query parameters; no payment checkout added.
+- Typography: existing Geist variable font applies globally, with Arial fallback. Header, footer, portfolio, technology stack, case study and service routes preserved.
+- Validation: 61 JS/JSX modules transpiled without diagnostics. Isolated Chromium preview verified six pricing category switches, carousel arrows, logo rendering, Geist CSS family and 390px section overflow. Full Vite build could not run in the Linux environment because the source archive bundled Windows-only Rollup/esbuild dependencies; full-site browser navigation was not verified.
+- node_modules omitted from delivery: install with `npm install` then `npm run dev` or `npm run build`.

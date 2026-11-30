@@ -1,0 +1,38 @@
+.af-pricing{--price-blue:#0752e0;--price-ink:#101525;box-sizing:border-box;padding:55px 46px;background:linear-gradient(145deg,#f8f9fc,#eef2fa);color:var(--price-ink)}
+.af-pricing *, .af-pricing *::before,.af-pricing *::after{box-sizing:border-box}
+.af-pricing-shell{max-width:1280px;margin:auto;background:linear-gradient(150deg,#fff,#f6f8fc);border:1px solid #dce3f1;border-radius:24px;padding:36px 38px;box-shadow:0 22px 65px #142c6410}
+.af-pricing-header{position:static;grid-template-columns:.9fr 1.1fr;gap:35px;align-items:center;padding:0 0 24px;border-bottom:1px solid #cfd9ec;background:transparent;color:inherit;width:auto;box-shadow:none;z-index:auto}
+.af-pricing-header h2{font-size:clamp(32px,4vw,56px);line-height:1.08;letter-spacing:-.05em;font-weight:800;margin:7px 0 0;color:var(--price-ink)}
+.af-pricing-kicker{text-transform:uppercase;letter-spacing:.15em;color:var(--price-blue);font-weight:750;font-size:11px;margin:0 ; text-align: center}
+.af-pricing-header>p{font-size:14px;color:#52617d;line-height:1.65;margin:0}
+.af-pricing-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 44px}
+.af-pricing-tabs button{cursor:pointer;background:#fff;color:var(--price-ink);border:1px solid #d2dbee;border-radius:999px;min-height:43px;padding:10px 17px;font-weight:650;font-size:13px;line-height:1.2;transition:background .2s,color .2s}
+.af-pricing-tabs button[aria-pressed=true]{background:linear-gradient(110deg,#172147,#0752e0);border-color:transparent;color:#fff}
+.af-pricing-slider{position:relative;min-width:0}
+.af-pricing-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 44px)/3);gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;align-items:stretch;padding:2px 0 24px}
+.af-pricing-track::-webkit-scrollbar{display:none}
+.af-price-card{scroll-snap-align:start;min-width:0;display:flex;flex-direction:column;align-items:flex-start;position:relative;border:1px solid #d6dff0;border-radius:17px;padding:24px;min-height:440px;background:linear-gradient(160deg,#fff,#f1f4fa);color:var(--price-ink);box-shadow:0 12px 24px #182f5b08}
+.af-price-popular{background:linear-gradient(165deg,#192347 0%,#0752e0 100%);border-color:#0752e0;color:#fff;box-shadow:0 14px 28px #102e7030}
+.af-price-top{display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%;min-height:26px;color:#5e79c3;text-transform:uppercase;font-size:10px;font-weight:800;letter-spacing:.1em}
+.af-price-popular .af-price-top{color:#d3e1ff}
+.af-price-badge{border-radius:999px;background:#ffffff24;color:#fff;padding:6px 9px;font-size:9px;letter-spacing:.07em}
+.af-price-card h3{font-size:clamp(20px,1.75vw,26px);font-weight:750;line-height:1.14;letter-spacing:-.035em;margin:10px 0;color:inherit}
+.af-price-old{font-size:14px;text-decoration:line-through;opacity:.68;margin-bottom:3px}
+.af-price-value{font-size:clamp(25px,2.9vw,39px);font-weight:800;line-height:1.12;letter-spacing:-.045em;color:inherit;margin:0 0 10px;overflow-wrap:anywhere}
+.af-price-quote{font-size:24px}
+.af-price-description,.af-price-renewal{font-size:13px;line-height:1.5;margin:0 0 12px;color:#556783}
+.af-price-renewal{font-size:12px}
+.af-price-popular .af-price-description,.af-price-popular .af-price-renewal{color:#e0e9ff}
+.af-price-features{list-style:none;margin:3px 0 20px;padding:0;width:100%;max-height:225px;overflow:auto;scrollbar-width:thin;scrollbar-color:#a7b6d1 transparent}
+.af-price-features li{position:relative;padding:0 0 0 22px;margin:0 0 10px;color:#425571;font-size:12px;line-height:1.4;overflow-wrap:anywhere}
+.af-price-features li::before{content:'✓';position:absolute;left:0;color:var(--price-blue);font-weight:800}
+.af-price-popular .af-price-features li{color:#edf3ff}.af-price-popular .af-price-features li::before{color:#c5f66e}
+.af-price-cta{display:inline-flex;gap:12px;align-items:center;justify-content:center;margin-top:auto;min-height:47px;padding:12px 19px;background:linear-gradient(130deg,#1c63ed,#0752e0);border:1px solid transparent;color:#fff;text-decoration:none;font-size:13px;font-weight:700;border-radius:10px;box-shadow:0 12px 22px #0752e026;transition:transform .2s,background .2s}
+.af-price-popular .af-price-cta{background:#ffffff12;border-color:#ffffff55;box-shadow:none}.af-price-cta:hover{color:#fff;transform:translateY(-2px);background:#0645bb}
+.af-price-arrow{position:absolute;z-index:2;top:calc(50% - 12px);transform:translateY(-50%);width:52px;height:52px;display:grid;place-items:center;border:1px solid #d8e2ef;background:#fff;color:#0752e0;border-radius:50%;font-size:29px;font-weight:400;line-height:1;cursor:pointer;box-shadow:0 8px 25px #132f571a}
+.af-price-prev{left:-64px}.af-price-next{right:-64px}.af-price-arrow:disabled{opacity:.36;cursor:default;box-shadow:none}
+.af-pricing-footer{margin:20px 0 0;color:#52617d;font-size:13px;line-height:1.5}.af-pricing-footer a{color:var(--price-blue);font-weight:700;text-decoration:none}
+.af-pricing :is(a,button):focus-visible{outline:3px solid #7ba8ff;outline-offset:3px}
+@media(max-width:1000px){.af-pricing{padding:45px 34px}.af-pricing-shell{padding:28px}.af-pricing-track{grid-auto-columns:calc((100% - 18px)/2);gap:18px}.af-price-prev{left:-46px}.af-price-next{right:-46px}.af-price-arrow{width:40px;height:40px}}
+@media(max-width:650px){.af-pricing{padding:35px 14px}.af-pricing-shell{padding:23px 15px;border-radius:17px}.af-pricing-header{grid-template-columns:1fr;gap:14px;padding-bottom:18px}.af-pricing-header>p{font-size:13px}.af-pricing-tabs{gap:7px;margin:16px 0 24px}.af-pricing-tabs button{font-size:12px;padding:9px 12px;min-height:39px}.af-pricing-track{grid-auto-columns:100%;gap:12px;padding:0 0 12px}.af-price-card{min-height:420px;padding:21px}.af-price-value{font-size:35px}.af-price-quote{font-size:25px}.af-price-arrow{position:static;transform:none;margin:8px 0 0;width:40px;height:40px}.af-pricing-slider{display:grid;grid-template-columns:1fr 1fr}.af-pricing-track{grid-column:1/-1;grid-row:1}.af-price-prev{grid-row:2;justify-self:start}.af-price-next{grid-row:2;justify-self:end}.af-pricing-footer{margin-top:17px}}
+@media(prefers-reduced-motion:reduce){.af-pricing *{transition:none!important}}

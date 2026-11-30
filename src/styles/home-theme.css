@@ -1,0 +1,117 @@
+/* Unified TheAppfinity home/portfolio design tokens. The hero CTA remains the source of truth. */
+:root {
+  --af-section-heading: clamp(2rem, 4vw, 3.5rem);
+  --af-heading-weight: 800;
+  --af-card-heading: clamp(1.15rem, 1.65vw, 1.5rem);
+  --af-section-width: 1280px;
+  --af-section-gutter: clamp(14px, 3.2vw, 46px);
+  --af-shell-padding: clamp(16px, 2.65vw, 38px);
+  --af-section-space: clamp(40px, 5vw, 72px);
+  --af-panel: linear-gradient(150deg,#fff,#f6f8fc);
+  --af-section-bg: linear-gradient(145deg,#f8f9fc,#eef2fa);
+  --af-primary-button: linear-gradient(180deg,#1a63e8,var(--color-primary) 55%);
+  --af-primary-shadow: inset 0 1px #ffffff40,0 1px 3px #0752e066,0 8px 24px -8px #0752e08c;
+  --af-primary-hover: inset 0 1px #ffffff40,0 2px 6px #0752e066,0 16px 40px -8px #0752e099;
+  --af-secondary-shadow: 0 1px 3px #0a14320d;
+}
+/* One section-heading scale; the hero H1 remains the larger display heading. */
+#root :is(.af-home-page,.af-portfolio-page) :is(h1,h2,h3) {font-family:var(--font-display)!important;}
+#root .af-home-page h2:not(.case-index-card h2),
+#root .af-portfolio-page .af-portfolio-head h1 {
+  font-size:var(--af-section-heading)!important; font-weight:var(--af-heading-weight)!important;
+  line-height:1.12!important; letter-spacing:-.04em!important;
+  text-align: center;
+}
+#root .af-home-page .b360-title strong {font-weight:var(--af-heading-weight);}
+#root .af-home-page .hh-section h1{font-weight:var(--af-heading-weight)!important;}
+#root :is(.af-home-page,.af-portfolio-page) :is(.af-project-bottom h3,.af-price-card h3,.af-tech-group h3,.case-index-card h2) {
+ font-size:var(--af-card-heading)!important;font-weight:700!important;line-height:1.2!important;letter-spacing:-.025em!important;
+}
+#root .af-home-page h3:not(.af-project-bottom h3):not(.af-price-card h3):not(.af-tech-group h3){font-size:var(--af-card-heading)!important;font-weight:700!important;line-height:1.2!important;}
+#root .af-home-page .b360-title strong{white-space:normal;}
+/* Matching section gutters, panel width, and header geometry on pricing and portfolio. */
+#root :is(.af-pricing,.af-portfolio){padding:var(--af-section-space) var(--af-section-gutter);background:var(--af-section-bg);}
+#root :is(.af-pricing-shell,.af-portfolio-shell){box-sizing:border-box;width:100%;max-width:var(--af-section-width);min-width:0;margin:0 auto;padding:var(--af-shell-padding);background:var(--af-panel);border:1px solid #dce3f1;border-radius:24px;box-shadow:0 22px 65px #142c6410;}
+#root :is(.af-pricing-header,.af-portfolio-head.af-section-split){grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:35px;align-items:center;text-align:left;max-width:none;padding:0 0 24px;margin:0;border-bottom:1px solid #cfd9ec;}
+#root :is(.af-pricing-header,.af-portfolio-head.af-section-split) h2,#root .af-portfolio-head.af-section-split h1{margin:7px 0 0;color:var(--color-ink);}
+#root :is(.af-pricing-header,.af-portfolio-head.af-section-split)>p{font-size:14px;color:#52617d;line-height:1.65;margin:0; text-align: center;}
+#root .af-portfolio-head.af-section-split .af-portfolio-line{margin:0 0 10px;}
+
+#root .af-portfolio-controls{max-width:none;width:100%;margin:18px 0 44px;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;}
+#root :is(.af-pricing-tabs,.af-portfolio-primary,.af-portfolio-secondary){display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:10px;}
+#root .af-portfolio-primary button,#root .af-portfolio-secondary button{flex:0 1 auto;min-width:0;white-space:normal;}
+#root .af-portfolio-secondary{border-top:1px solid #dce3f1;margin-top:16px;padding-top:16px;}
+#root .af-portfolio-grid{max-width:none;width:100%;gap:22px;}
+#root .af-portfolio-more{margin:34px auto 0;}
+#root .af-about-columns,#root .af-tech-layout{max-width:var(--af-section-width);}
+#root .af-home-page .af-home-section:not(.af-portfolio){padding:var(--af-section-space) var(--af-section-gutter);}
+#root .af-home-page .featured-case-studies .shell{width:calc(100% - var(--af-section-gutter) * 2);max-width:var(--af-section-width);}
+#root .af-home-page .featured-case-studies-heading h2{max-width:none;}
+#root .af-project-view,#root .af-project-arrow,#root .af-tech-fallback{color:var(--color-primary);}
+#root .af-tech-fallback{background:var(--color-primary-soft);}
+#root .af-price-popular{background:linear-gradient(165deg,#17244c 0%,var(--color-primary) 100%);}
+#root .af-price-popular .af-price-features li::before{color:#fff;}
+#root .af-stat-card,#root .af-tech-layout{border-color:#0752e066;}
+#root .af-review-card{background:var(--af-primary-button);}
+/* Reuse original CTA styles for active filters and primary actions, and ghost CTA for inactive controls. */
+#root :is(.af-pricing,.af-home-section,.featured-case-studies,.af-portfolio-page) .uc-btn,
+#root .af-project-dialog .uc-btn {
+  border-radius:var(--radius-full);display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  font-size:.9375rem;font-weight:600;line-height:1;text-decoration:none;letter-spacing:0;
+  min-height:48px;padding:16px 30px;cursor:pointer;position:relative;overflow:hidden;
+  transition:transform .3s var(--ease-spring),box-shadow .3s ease,background-color .3s ease,border-color .3s ease,color .3s ease;
+}
+#root :is(.af-pricing,.af-home-section,.featured-case-studies,.af-portfolio-page) .uc-btn-primary,
+#root .af-project-dialog .uc-btn-primary {
+  background:var(--af-primary-button);color:#fff;border:0;box-shadow:var(--af-primary-shadow);
+}
+#root :is(.af-pricing,.af-home-section,.featured-case-studies,.af-portfolio-page) .uc-btn-ghost {
+  color:var(--color-text);background:#ffffffb3;border:1px solid var(--color-border);box-shadow:var(--af-secondary-shadow);
+}
+#root :is(.af-pricing,.af-home-section,.featured-case-studies,.af-portfolio-page) .uc-btn-primary:hover:not(:disabled),#root .af-project-dialog .uc-btn-primary:hover{background:var(--af-primary-button);color:#fff;box-shadow:var(--af-primary-hover);transform:translateY(-2px);}
+#root :is(.af-pricing,.af-home-section,.featured-case-studies,.af-portfolio-page) .uc-btn-ghost:hover:not(:disabled){background:#ffffffb3;color:var(--color-primary);border-color:#0752e066;box-shadow:var(--shadow-glow);transform:translateY(-2px);}
+#root :is(.af-pricing,.af-home-section,.featured-case-studies) .uc-btn:active:not(:disabled){transform:translateY(0) scale(.98);}
+#root .af-tech-tabs .uc-btn{justify-content:space-between;text-align:left;line-height:1.2;padding:14px 18px;min-width:0;}
+#root .af-price-arrow.uc-btn{padding:0;min-height:0;flex:none;width:52px;height:52px;font-size:29px;line-height:1;color:var(--color-primary);}
+#root .af-price-arrow.uc-btn:hover:not(:disabled){transform:translateY(-50%) scale(1.05);}
+#root .af-price-arrow.uc-btn:disabled{cursor:default;opacity:.36;box-shadow:none;}
+/* Hero service chips use the ghost CTA's shape and styling without suggesting they are links. */
+#root .af-home-page .hh-features{max-width:1120px;margin-inline:auto;}
+#root .af-home-page .hh-feat-pill{background:#ffffffb3;color:var(--color-text);border:1px solid var(--color-border);border-radius:var(--radius-full);box-shadow:var(--af-secondary-shadow);font-weight:600;font-size:.9375rem;white-space:normal;line-height:1.25;}
+#root .af-home-page .hh-feat-pill:hover{color:var(--color-primary);border-color:#0752e066;box-shadow:var(--shadow-glow);transform:translateY(-2px);}
+.af-service-icon{color:var(--color-primary);flex:0 0 20px;}
+/* Compact icon-only carousel navigation keeps its size and accessible controls. */
+#root .af-home-page :is(.css-slider-btn,.rc-nav-btn,.vt-nav-btn){border:1px solid var(--color-border);background:#ffffffb3;color:var(--color-primary);box-shadow:var(--af-secondary-shadow);border-radius:50%;}
+#root .af-home-page :is(.css-slider-btn,.rc-nav-btn,.vt-nav-btn):hover:not(:disabled){background:var(--af-primary-button);color:#fff;box-shadow:var(--af-primary-hover);border-color:transparent;}
+#root .af-home-page .css-slider-dot.is-active{background:var(--color-primary);}
+@media(max-width:1000px){#root .af-price-arrow.uc-btn{width:40px;height:40px;}#root .af-price-prev{left:-44px}#root .af-price-next{right:-44px}}
+@media(max-width:768px){#root .af-home-page .hh-features{grid-template-columns:repeat(2,minmax(0,1fr))!important;}#root .af-home-page .hh-feat-pill{font-size:.8125rem!important;min-width:0;padding:11px 8px;white-space:normal;}#root .af-home-page .hh-feat-pill img{flex:0 0 20px;}#root .af-home-page .hh-feat-pill:last-child{grid-column:1/-1;justify-self:center;width:auto;padding-inline:22px;}}
+@media(max-width:650px){
+ #root :is(.af-pricing-shell,.af-portfolio-shell){border-radius:17px;}
+ #root :is(.af-pricing-header,.af-portfolio-head.af-section-split){grid-template-columns:1fr;gap:14px;padding-bottom:18px;}
+ #root :is(.af-pricing-tabs,.af-portfolio-primary,.af-portfolio-secondary){gap:7px;}
+ #root .af-portfolio-controls{margin:16px 0 24px;}
+ #root :is(.af-pricing,.af-home-section,.featured-case-studies,.af-portfolio-page) .uc-btn{font-size:.8125rem;min-height:42px;padding:12px 17px;}
+ #root .af-tech-tabs .uc-btn{font-size:.75rem;padding:10px 12px;}
+ #root .af-price-arrow.uc-btn{min-height:0;padding:0;font-size:24px;width:40px;height:40px;}
+ #root .af-price-arrow.uc-btn:hover:not(:disabled){transform:scale(1.05);}
+ #root .af-portfolio-grid{gap:16px;}
+}
+@media(max-width:520px){#root .af-portfolio-grid{grid-template-columns:1fr;}}
+@media(prefers-reduced-motion:reduce){#root :is(.af-home-page,.af-portfolio-page) .uc-btn{transition:none!important;}#root :is(.af-home-page,.af-portfolio-page) .uc-btn:hover{transform:none!important;}}
+@media(min-width:651px){#root .af-price-arrow.uc-btn{position:absolute;transform:translateY(-50%);}}
+/* Use the same primary accent for decorative UI, while keeping brand art and review stars intact. */
+#root .af-home-page{--color-accent-cyan:var(--color-primary);}
+#root .af-home-page .uc-gradient-text{background-image:linear-gradient(100deg,#0752e0,#4f8bff);}
+/* Keep card media aligned when project titles wrap to different numbers of lines. */
+#root .af-project-card{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;}
+#root .af-project-card .af-project-image{flex:none;width:100%;}
+#root .af-project-card .af-project-body{flex:1;width:100%;}
+@media(min-width:651px){
+ #root .af-price-prev{left:calc(-1 * var(--af-shell-padding) - 12px);}
+ #root .af-price-next{right:calc(-1 * var(--af-shell-padding) - 12px);}
+}
+@media(max-width:650px){
+ #root .af-price-arrow.uc-btn{position:static;left:auto;right:auto;top:auto;transform:none;}
+ #root .af-price-arrow.uc-btn:hover:not(:disabled){transform:scale(1.05);}
+}

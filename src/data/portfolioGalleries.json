@@ -1,0 +1,113 @@
+{
+  "zendo-whatsapp-crm": [
+    "/case-study-media/zendo-whatsapp-crm/inbox.webp",
+    "/case-study-media/zendo-whatsapp-crm/chat.webp",
+    "/case-study-media/zendo-whatsapp-crm/deals.webp",
+    "/case-study-media/zendo-whatsapp-crm/leads.webp",
+    "/case-study-media/zendo-whatsapp-crm/mobile-welcome.webp",
+    "/case-study-media/zendo-whatsapp-crm/tasks.webp"
+  ],
+  "surveyflow-crm": [
+    "/case-study-media/surveyflow-crm/form-builder.webp",
+    "/case-study-media/surveyflow-crm/project-surveys.webp",
+    "/case-study-media/surveyflow-crm/respondent-form.webp",
+    "/case-study-media/surveyflow-crm/results-summary.webp",
+    "/case-study-media/surveyflow-crm/survey-library.webp"
+  ],
+  "converse-ai-crm": [
+    "/case-study-media/converse-ai-crm/inbox.webp",
+    "/case-study-media/converse-ai-crm/ai-settings.webp",
+    "/case-study-media/converse-ai-crm/analytics.webp",
+    "/case-study-media/converse-ai-crm/contacts.webp",
+    "/case-study-media/converse-ai-crm/email-settings.webp",
+    "/case-study-media/converse-ai-crm/templates.webp"
+  ],
+  "xero-rise-crm": [
+    "/case-study-media/xero-rise-crm/dashboard.webp",
+    "/case-study-media/xero-rise-crm/client-workspace.webp",
+    "/case-study-media/xero-rise-crm/contacts-in-xero.webp",
+    "/case-study-media/xero-rise-crm/invoice-in-xero.webp",
+    "/case-study-media/xero-rise-crm/sync-queue.webp"
+  ],
+  "deal-rooms-crm": [
+    "/case-study-media/deal-rooms-crm/dashboard.webp",
+    "/case-study-media/deal-rooms-crm/activity.webp",
+    "/case-study-media/deal-rooms-crm/add-block.webp",
+    "/case-study-media/deal-rooms-crm/create-room.webp",
+    "/case-study-media/deal-rooms-crm/files-block.webp",
+    "/case-study-media/deal-rooms-crm/password-gate.webp"
+  ],
+  "accounting-inventory-erp": [
+    "/case-study-media/accounting-inventory-erp/dashboard.webp",
+    "/case-study-media/accounting-inventory-erp/customer-ledger.webp",
+    "/case-study-media/accounting-inventory-erp/point-of-sale.webp",
+    "/case-study-media/accounting-inventory-erp/purchase-entry.webp",
+    "/case-study-media/accounting-inventory-erp/warehouse-stock.webp",
+    "/case-study-media/accounting-inventory-erp/warehouse-transfer.webp"
+  ],
+  "coravo-crm-erp": [
+    "/case-study-media/coravo-crm-erp/coravo-deals.webp",
+    "/case-study-media/coravo-crm-erp/coravo-dashboard.webp",
+    "/case-study-media/coravo-crm-erp/coravo-invoice.webp",
+    "/case-study-media/coravo-crm-erp/coravo-items.webp",
+    "/case-study-media/coravo-crm-erp/coravo-reports.webp",
+    "/case-study-media/coravo-crm-erp/coravo-tenant-landlord.webp"
+  ],
+  "perfex-appointment-booking": [
+    "/case-study-media/perfex-appointment-booking/client-booking.webp",
+    "/case-study-media/perfex-appointment-booking/booking-history.webp",
+    "/case-study-media/perfex-appointment-booking/calendar.webp",
+    "/case-study-media/perfex-appointment-booking/event-types.webp",
+    "/case-study-media/perfex-appointment-booking/reporting.webp",
+    "/case-study-media/perfex-appointment-booking/working-hours.webp"
+  ],
+  "rental-management-crm": [
+    "/case-study-media/rental-management-crm/rental-product.webp",
+    "/case-study-media/rental-management-crm/maintenance-checklist.webp",
+    "/case-study-media/rental-management-crm/product-management.webp",
+    "/case-study-media/rental-management-crm/rental-cart.webp",
+    "/case-study-media/rental-management-crm/rental-orders.webp",
+    "/case-study-media/rental-management-crm/rental-pricing.webp"
+  ],
+  "iron-bird-fit": [
+    "/case-study-media/iron-bird-fit/welcome.webp",
+    "/case-study-media/iron-bird-fit/activity.webp",
+    "/case-study-media/iron-bird-fit/coach-calls.webp",
+    "/case-study-media/iron-bird-fit/daily-plan.webp",
+    "/case-study-media/iron-bird-fit/food-entry.webp",
+    "/case-study-media/iron-bird-fit/nutrition.webp",
+    "/case-study-media/iron-bird-fit/trainer.webp",
+    "/case-study-media/iron-bird-fit/workout.webp"
+  ],
+  "direct-orthopedic-therapy": [
+    "/case-study-media/direct-orthopedic-therapy/exercise-plan.webp",
+    "/case-study-media/direct-orthopedic-therapy/achievements.webp",
+    "/case-study-media/direct-orthopedic-therapy/exercise-progress.webp",
+    "/case-study-media/direct-orthopedic-therapy/provider-messaging.webp"
+  ],
+  "orthopedic-app": [
+    "/case-study-media/orthopedic-app/home.webp",
+    "/case-study-media/orthopedic-app/anatomy.webp",
+    "/case-study-media/orthopedic-app/approaches.webp",
+    "/case-study-media/orthopedic-app/classification.webp",
+    "/case-study-media/orthopedic-app/examinations.webp",
+    "/case-study-media/orthopedic-app/indications.webp",
+    "/case-study-media/orthopedic-app/measurements.webp",
+    "/case-study-media/orthopedic-app/techniques.webp"
+  ],
+  "osdental-mobile": [
+    "/case-study-media/osdental-mobile/goal-status-overview.webp",
+    "/case-study-media/osdental-mobile/daily-production-records.webp",
+    "/case-study-media/osdental-mobile/goal-achievement.webp",
+    "/case-study-media/osdental-mobile/goal-notifications.webp",
+    "/case-study-media/osdental-mobile/searchable-goals.webp"
+  ],
+  "artist-helper": [
+    "/case-study-media/artist-helper/reference-and-palette.webp",
+    "/case-study-media/artist-helper/add-image.webp",
+    "/case-study-media/artist-helper/blue-filter.webp",
+    "/case-study-media/artist-helper/colour-wheel.webp",
+    "/case-study-media/artist-helper/eyedropper.webp",
+    "/case-study-media/artist-helper/orange-filter.webp"
+  ]
+}

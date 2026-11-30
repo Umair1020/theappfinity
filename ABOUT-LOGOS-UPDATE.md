@@ -1,0 +1,1 @@
+About section: six original logo cards (including supplied DesignRush image) on the left, four existing stats and CTA on the right. Mobile stacks reviews above stats. DesignRush text and 4.9 rating copied from the supplied earlier reference, not independently verified. No other website changes.

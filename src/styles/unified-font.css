@@ -1,0 +1,14 @@
+:root, body, #root {
+  --site-body-font: 'Geist', Arial, sans-serif;
+  --site-heading-font: 'Geist', Arial, sans-serif;
+  --font-geist: 'Geist', Arial, sans-serif;
+  --font-display: 'Geist', Arial, sans-serif;
+  --font-body: 'Geist', Arial, sans-serif;
+  --font-sans: 'Geist', Arial, sans-serif;
+  --font-mono: 'Geist', Arial, sans-serif;
+  --default-font-family: 'Geist', Arial, sans-serif;
+  --default-mono-font-family: 'Geist', Arial, sans-serif;
+}
+html body, html body #root, html body #root :where(*), html body #root :where(*::before,*::after) {
+  font-family: 'Geist', Arial, sans-serif !important;
+}

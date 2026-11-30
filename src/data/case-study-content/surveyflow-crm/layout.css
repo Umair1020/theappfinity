@@ -1,0 +1,47 @@
+.appfinity-case-study .preview-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 1rem; align-items: start; }
+.appfinity-case-study .preview-grid .primary-screen { grid-row: span 2; }
+.appfinity-case-study .product-surface { margin: 0; min-width: 0; }
+.appfinity-case-study .desktop-screen {
+  display: block;
+  overflow: hidden;
+  border: 1px solid #c3d1e7;
+  border-radius: 14px;
+  background: #f7f9fc;
+  box-shadow: 0 10px 26px #142e531b;
+}
+.appfinity-case-study .desktop-screen:hover { border-color: #5e85c8; }
+.appfinity-case-study .desktop-screen img { width: 100%; }
+.appfinity-case-study .product-preview figcaption { text-align: left; }
+.appfinity-case-study .product-preview .gallery-note { margin-top: 1rem; }
+.appfinity-case-study .stack { margin-top: 2rem; }
+.appfinity-case-study .stack ul { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 1rem 0 0; list-style: none; }
+.appfinity-case-study .stack li { padding: .45rem .8rem; border: 1px solid var(--line); background: white; border-radius: 99px; font-size: .88rem; font-weight: 650; }
+
+@media (max-width: 655px) {
+  .appfinity-case-study .preview-grid { grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .appfinity-case-study .preview-grid .primary-screen { grid-column: 1 / -1; grid-row: auto; }
+  .appfinity-case-study .desktop-screen { border-radius: 10px; }
+}
+
+.appfinity-case-study .preview-grid .product-surface:not(.primary-screen) img {
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+  object-position: top;
+}
+.appfinity-case-study .visual .desktop-screen img {
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+  object-position: top;
+}
+
+.appfinity-case-study .preview-grid .product-surface:not(.primary-screen) img {
+  aspect-ratio: auto;
+}
+
+.appfinity-case-study .respondent-visual .desktop-screen {
+  max-width: 390px;
+  margin-inline: auto;
+}
+.appfinity-case-study .walkthrough .visual .desktop-screen img {
+  aspect-ratio: auto;
+}
